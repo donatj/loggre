@@ -11,6 +11,10 @@ updates:
     schedule:
       interval: "quarterly"
     groups:
+      react:
+        patterns:
+          - "react"
+          - "@react/*"
       oxc:
         patterns:
           - "oxlint"
