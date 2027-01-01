@@ -15,6 +15,9 @@ updates:
         patterns:
           - "rollup"
           - "@rollup/*"
+        update-types:
+          - "minor"
+          - "patch"
       oxc:
         patterns:
           - "ox*"
