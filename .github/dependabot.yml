@@ -11,10 +11,10 @@ updates:
     schedule:
       interval: "quarterly"
     groups:
-      react:
+      rollup:
         patterns:
-          - "react"
-          - "@react/*"
+          - "rollup"
+          - "@rollup/*"
       oxc:
         patterns:
           - "ox*"
