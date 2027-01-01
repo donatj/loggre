@@ -17,8 +17,7 @@ updates:
           - "@react/*"
       oxc:
         patterns:
-          - "oxlint"
-          - "oxfmt"
+          - "ox*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
